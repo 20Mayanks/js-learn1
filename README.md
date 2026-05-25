@@ -1,2 +1,2 @@
 # js-learn1
-A code repo for javascript lerning
+A code repo for javascript learning
